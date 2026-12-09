@@ -1,24 +1,33 @@
-REGISTER <br/>
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/becf46d2-319d-4c31-9244-39734c58d5d7" />
+Tampilan Deploy :
 <br/>
-LOGIN
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/d0803ebb-9a3f-4e9c-bbd0-c2de63f084d6" />
 <br/>
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/20ea7add-ac1a-4036-b3be-221ce9004bcb" />
+Registrasi
 <br/>
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/94d661a7-dc9b-41c0-ac9f-ed4739cd8d38" />
+<br/>
+Login
+<br/>
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/7e2a50ed-be6f-41af-9e30-9fe828e8650c" />
+<br/>
+PUT
+<br/>
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/7bb25f6b-6ef8-4429-8978-ff8440c0ac48" />
+<br/>
+
 GET
 <br/>
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/ebe0dc54-2879-4e44-bfb5-622ddbd4921f" />
-<br/>
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/de0ede53-0b10-40c6-97db-3548fb730956" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/3ac1da85-9a0d-4a64-8210-d4adf3dd1c5b" />
 <br/>
 
-PUT <br/>
-<img width="578" height="366" alt="{FFF8E790-C1D4-464F-8399-9D6A8BCBC73E}" src="https://github.com/user-attachments/assets/8ec9cc34-8a80-4a9a-ad68-ea434e468969" />
+
+POST
 <br/>
-POST <br/>
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/6944dd9a-43d1-41ea-99d2-b370029766d0" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/e0ede916-6e15-44a2-8713-1ae0f96fcb79" />
+
 <br/>
 DELETE <br/>
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/c50b4e8f-79ad-4633-a0fd-529189c7538e" />
 
-<img width="575" height="364" alt="{CE6014CB-B7C8-48B2-BDA3-A6249D7885AA}" src="https://github.com/user-attachments/assets/9cec443c-35d9-4e8d-9cdd-7730f697e133" />
+
 
